@@ -1,0 +1,97 @@
+{
+  "dataset": {
+    "evaluation_rows": 171,
+    "feature_count": 30,
+    "name": "sklearn_breast_cancer",
+    "train_rows": 398
+  },
+  "date": "2026-12-13",
+  "drift_summary": {
+    "max_psi": 0.503825297521,
+    "mean_psi": 0.130881749833
+  },
+  "feature_psi": {
+    "area error": 0.083211902621,
+    "compactness error": 0.403352730839,
+    "concave points error": 0.068603216437,
+    "concavity error": 0.066896844927,
+    "fractal dimension error": 0.100583869337,
+    "mean area": 0.025555467896,
+    "mean compactness": 0.096685481317,
+    "mean concave points": 0.127728191053,
+    "mean concavity": 0.114574183008,
+    "mean fractal dimension": 0.073314465712,
+    "mean perimeter": 0.029525626592,
+    "mean radius": 0.037231222958,
+    "mean smoothness": 0.074689303269,
+    "mean symmetry": 0.062194687214,
+    "mean texture": 0.108291281818,
+    "perimeter error": 0.119986662406,
+    "radius error": 0.10033296422,
+    "smoothness error": 0.270374323732,
+    "symmetry error": 0.076186288924,
+    "texture error": 0.280390603656,
+    "worst area": 0.503825297521,
+    "worst compactness": 0.292712391853,
+    "worst concave points": 0.120764137979,
+    "worst concavity": 0.092540960781,
+    "worst fractal dimension": 0.271879263515,
+    "worst perimeter": 0.029266920895,
+    "worst radius": 0.048290908583,
+    "worst smoothness": 0.095382405409,
+    "worst symmetry": 0.082315236212,
+    "worst texture": 0.069765654311
+  },
+  "models": {
+    "hist_gradient_boosting": {
+      "balanced_accuracy": 0.940712616822,
+      "brier_score": 0.037169931714,
+      "f1": 0.952830188679,
+      "log_loss": 0.121562713749,
+      "robustness_score": 0.96618580175,
+      "roc_auc": 0.989778037383
+    },
+    "logistic_regression": {
+      "balanced_accuracy": 0.964150116822,
+      "brier_score": 0.026374315234,
+      "f1": 0.966507177033,
+      "log_loss": 0.089769289319,
+      "robustness_score": 0.978918109437,
+      "roc_auc": 0.996933411215
+    },
+    "random_forest": {
+      "balanced_accuracy": 0.943852219626,
+      "brier_score": 0.040846363754,
+      "f1": 0.952380952381,
+      "log_loss": 0.146331371872,
+      "robustness_score": 0.968005233451,
+      "roc_auc": 0.994012850467
+    }
+  },
+  "scenario": {
+    "experiment_date": "2026-12-13",
+    "feature_indices": [
+      11,
+      14,
+      15,
+      21,
+      23,
+      25,
+      29
+    ],
+    "feature_names": [
+      "texture error",
+      "smoothness error",
+      "compactness error",
+      "worst texture",
+      "worst area",
+      "worst compactness",
+      "worst fractal dimension"
+    ],
+    "mask_ratio": 0.018267466935,
+    "noise_ratio": 0.070488458062,
+    "scale_factor": 1.037907048385,
+    "shift_direction": 1.0,
+    "strength": 0.379070483848
+  }
+}
