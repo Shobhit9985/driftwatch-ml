@@ -1,37 +1,37 @@
 # Latest DriftWatch Report
 
-**Experiment date:** 2026-12-15
+**Experiment date:** 2026-12-16
 
 ## Drift scenario
 
-- Drift strength: `0.422`
-- Scale factor: `1.042`
-- Noise ratio: `0.076`
-- Mask ratio: `0.020`
-- Affected features: mean smoothness, mean compactness, mean concavity, texture error, concave points error, worst perimeter, worst compactness
+- Drift strength: `0.407`
+- Scale factor: `1.041`
+- Noise ratio: `0.074`
+- Mask ratio: `0.019`
+- Affected features: mean radius, mean smoothness, texture error, area error, worst smoothness, worst concave points, worst fractal dimension
 
 ## Model ranking
 
 | Rank | Model | Robustness | ROC-AUC | F1 | Balanced Acc. | Log Loss | Brier |
 |---:|---|---:|---:|---:|---:|---:|---:|
-| 1 | `logistic_regression` | 0.9891 | 0.9971 | 0.9859 | 0.9828 | 0.0775 | 0.0209 |
-| 2 | `hist_gradient_boosting` | 0.9753 | 0.9934 | 0.9677 | 0.9516 | 0.0965 | 0.0273 |
-| 3 | `random_forest` | 0.9670 | 0.9915 | 0.9524 | 0.9439 | 0.1462 | 0.0414 |
+| 1 | `logistic_regression` | 0.9764 | 0.9985 | 0.9615 | 0.9595 | 0.1097 | 0.0334 |
+| 2 | `random_forest` | 0.9623 | 0.9927 | 0.9423 | 0.9345 | 0.1518 | 0.0437 |
+| 3 | `hist_gradient_boosting` | 0.9547 | 0.9899 | 0.9327 | 0.9220 | 0.1806 | 0.0552 |
 
 ## Highest feature drift (PSI)
 
 | Feature | PSI |
 |---|---:|
-| mean concavity | 1.5398 |
-| mean compactness | 0.4619 |
-| worst compactness | 0.4461 |
-| concave points error | 0.3962 |
-| texture error | 0.3065 |
-| worst perimeter | 0.2006 |
-| mean smoothness | 0.1766 |
-| fractal dimension error | 0.1542 |
+| area error | 1.9373 |
+| texture error | 0.3715 |
+| worst fractal dimension | 0.3209 |
+| worst concave points | 0.2375 |
+| mean radius | 0.2262 |
+| mean smoothness | 0.1872 |
+| mean concavity | 0.1640 |
+| worst concavity | 0.1570 |
 
-**Mean PSI:** `0.1784`  
-**Max PSI:** `1.5398`
+**Mean PSI:** `0.1770`  
+**Max PSI:** `1.9373`
 
 _Generated automatically by the DriftWatch daily observatory pipeline._
