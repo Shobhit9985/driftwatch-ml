@@ -1,0 +1,97 @@
+{
+  "dataset": {
+    "evaluation_rows": 171,
+    "feature_count": 30,
+    "name": "sklearn_breast_cancer",
+    "train_rows": 398
+  },
+  "date": "2026-12-24",
+  "drift_summary": {
+    "max_psi": 0.355920403026,
+    "mean_psi": 0.114895293595
+  },
+  "feature_psi": {
+    "area error": 0.078685586493,
+    "compactness error": 0.033228017195,
+    "concave points error": 0.127542904609,
+    "concavity error": 0.070226670562,
+    "fractal dimension error": 0.355920403026,
+    "mean area": 0.05865467631,
+    "mean compactness": 0.066945907445,
+    "mean concave points": 0.326358231376,
+    "mean concavity": 0.118565286533,
+    "mean fractal dimension": 0.073640396278,
+    "mean perimeter": 0.052064983532,
+    "mean radius": 0.030245290529,
+    "mean smoothness": 0.094954131616,
+    "mean symmetry": 0.115436576988,
+    "mean texture": 0.10620947814,
+    "perimeter error": 0.118967048947,
+    "radius error": 0.084066393296,
+    "smoothness error": 0.029457550629,
+    "symmetry error": 0.03246680238,
+    "texture error": 0.18637601452,
+    "worst area": 0.025195858644,
+    "worst compactness": 0.054306720562,
+    "worst concave points": 0.141654755224,
+    "worst concavity": 0.120279016662,
+    "worst fractal dimension": 0.226005130587,
+    "worst perimeter": 0.18992854466,
+    "worst radius": 0.049216444982,
+    "worst smoothness": 0.090688042648,
+    "worst symmetry": 0.134223848346,
+    "worst texture": 0.255348095135
+  },
+  "models": {
+    "hist_gradient_boosting": {
+      "balanced_accuracy": 0.940639602804,
+      "brier_score": 0.030423477689,
+      "f1": 0.963636363636,
+      "log_loss": 0.113979342054,
+      "robustness_score": 0.97108068749,
+      "roc_auc": 0.992260514019
+    },
+    "logistic_regression": {
+      "balanced_accuracy": 0.9765625,
+      "brier_score": 0.018860422067,
+      "f1": 0.986175115207,
+      "log_loss": 0.072350866923,
+      "robustness_score": 0.987935534412,
+      "roc_auc": 0.99664135514
+    },
+    "random_forest": {
+      "balanced_accuracy": 0.943779205607,
+      "brier_score": 0.039560908045,
+      "f1": 0.963302752294,
+      "log_loss": 0.139912275193,
+      "robustness_score": 0.971220482547,
+      "roc_auc": 0.993574766355
+    }
+  },
+  "scenario": {
+    "experiment_date": "2026-12-24",
+    "feature_indices": [
+      7,
+      8,
+      17,
+      19,
+      21,
+      22,
+      29
+    ],
+    "feature_names": [
+      "mean concave points",
+      "mean symmetry",
+      "concave points error",
+      "fractal dimension error",
+      "worst texture",
+      "worst perimeter",
+      "worst fractal dimension"
+    ],
+    "mask_ratio": 0.020298621763,
+    "noise_ratio": 0.077452417472,
+    "scale_factor": 0.956289652107,
+    "shift_direction": -1.0,
+    "strength": 0.43710347893
+  }
+}
